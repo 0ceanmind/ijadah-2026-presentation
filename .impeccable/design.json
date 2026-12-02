@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "title": "Design System: Ijadah 2026 Achievements Board",
+  "extensions": {
+    "colorMeta": {
+      "solder-mask": { "role": "neutral", "displayName": "Solder Mask", "canonical": "#f3f6f1", "tonalRamp": ["#1f231f", "#3a3f3a", "#5a605a", "#7e857d", "#a4aca2", "#c9d2c3", "#e8ede5", "#f3f6f1"] },
+      "solder-mask-2": { "role": "neutral", "displayName": "Desk Mask", "canonical": "#e8ede5" },
+      "solder-mask-3": { "role": "neutral", "displayName": "Shadowed Mask", "canonical": "#dbe2d6" },
+      "mask-edge": { "role": "neutral", "displayName": "Mask Edge", "canonical": "#c9d2c3" },
+      "copper": { "role": "primary", "displayName": "Copper Trace", "canonical": "#b8743a", "tonalRamp": ["#3a220f", "#5c3618", "#7f4c23", "#a0612f", "#b8743a", "#c99365", "#d7b190", "#efe0d2"] },
+      "copper-dim": { "role": "primary", "displayName": "Unlit Copper", "canonical": "#d7b190" },
+      "enig-gold": { "role": "primary", "displayName": "ENIG Gold", "canonical": "#d2a646", "tonalRamp": ["#3b2c0a", "#5e4612", "#a97f22", "#c0942f", "#d2a646", "#e2bf6a", "#f1d48a", "#faefcf"] },
+      "gold-deep": { "role": "primary", "displayName": "Gold Rim", "canonical": "#a97f22" },
+      "gold-hi": { "role": "primary", "displayName": "Gold Highlight", "canonical": "#f1d48a" },
+      "silkscreen-ink": { "role": "neutral", "displayName": "Silkscreen Ink", "canonical": "#18201b", "tonalRamp": ["#18201b", "#2b332e", "#3a453e", "#5d6a61", "#8a958d", "#b0b9b2", "#d5dbd6", "#eef1ee"] },
+      "ink-2": { "role": "neutral", "displayName": "Secondary Ink", "canonical": "#3a453e" },
+      "ink-3": { "role": "neutral", "displayName": "Metadata Ink", "canonical": "#5d6a61" },
+      "ink-4": { "role": "neutral", "displayName": "Inactive Mark", "canonical": "#8a958d" },
+      "ic-package": { "role": "neutral", "displayName": "IC Package", "canonical": "#1d211f" },
+      "ic-package-2": { "role": "neutral", "displayName": "IC Package Bevel", "canonical": "#2b302d" },
+      "pin-tin": { "role": "neutral", "displayName": "Pin Tin", "canonical": "#c9ccc8" },
+      "net-1-green": { "role": "secondary", "displayName": "Net 1 Green", "canonical": "#3f8f31", "tonalRamp": ["#14300f", "#1f4a18", "#2d6a22", "#3f8f31", "#5fa852", "#8cc282", "#bbdbb4", "#e3efdf"] },
+      "net-2-blue": { "role": "secondary", "displayName": "Net 2 Blue", "canonical": "#1b7fb5", "tonalRamp": ["#0a2a3d", "#0f415e", "#155f88", "#1b7fb5", "#4a9cc8", "#7fbad9", "#b5d6e9", "#dfecf4"] },
+      "net-3-red": { "role": "secondary", "displayName": "Net 3 Red", "canonical": "#c41f27", "tonalRamp": ["#3f0a0d", "#621014", "#8f171d", "#c41f27", "#d24e54", "#e08488", "#edb6b8", "#f6e1df"] },
+      "net-4-brown": { "role": "secondary", "displayName": "Net 4 Admin Brown", "canonical": "#8a6239", "tonalRamp": ["#2c1f12", "#45301c", "#664828", "#8a6239", "#a68262", "#c0a58b", "#dacbb9", "#efe6dc"] },
+      "net-1-soft": { "role": "secondary", "displayName": "Net 1 Soft", "canonical": "#e3efdf" },
+      "net-2-soft": { "role": "secondary", "displayName": "Net 2 Soft", "canonical": "#dfecf4" },
+      "net-3-soft": { "role": "secondary", "displayName": "Net 3 Soft", "canonical": "#f6e1df" },
+      "net-4-soft": { "role": "secondary", "displayName": "Net 4 Soft", "canonical": "#efe6dc" },
+      "video-black": { "role": "neutral", "displayName": "Video Well", "canonical": "#101411" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Cover title (62px Arabic, 56px English) and closing thanks (66px). Once per slide at most." },
+      "headline": { "displayName": "Headline", "purpose": "Slide titles: map heading, goal titles (34 to 40px), evidence headings (30px)." },
+      "title": { "displayName": "Title", "purpose": "Lane goal names, probe labels, evidence column titles, card titles, presenter name." },
+      "body": { "displayName": "Body", "purpose": "Achievement and evidence text at 21 to 23px, measure capped at 62ch." },
+      "body-sm": { "displayName": "Body Small", "purpose": "Text inside multi-column evidence panels; the stage reading floor." },
+      "label": { "displayName": "Label", "purpose": "Buttons, links, rail text and stats." },
+      "designator": { "displayName": "Designator", "purpose": "Silkscreen only: U1 to U4, slide counter, item numbers, counts." }
+    },
+    "shadows": [
+      { "name": "stage-lift", "value": "0 1px 0 rgba(255,255,255,0.9) inset, 0 0 0 1px #c9d2c3, 0 24px 60px -24px rgba(24,32,27,0.28), 0 6px 16px -6px rgba(24,32,27,0.14)", "purpose": "The 1600 by 900 stage card above the desk." },
+      { "name": "component-drop", "value": "drop-shadow(0 6px 8px rgba(24,32,27,0.22))", "purpose": "Chip package SVGs standing off the board." },
+      { "name": "frame-contact", "value": "0 0 0 1px rgba(24,32,27,0.14), 0 18px 34px -20px rgba(24,32,27,0.45), 0 3px 8px -3px rgba(24,32,27,0.16)", "purpose": "Image and media frames." },
+      { "name": "card-rest", "value": "0 0 0 1px #c9d2c3, 0 18px 34px -22px rgba(24,32,27,0.45)", "purpose": "Material cards at rest." },
+      { "name": "start-pad", "value": "0 10px 24px -10px rgba(24,32,27,0.5)", "purpose": "The primary start pad; deepens to 0 14px 28px -10px on hover." },
+      { "name": "pad-halo", "value": "0 0 0 4px color-mix(in srgb, var(--net) 22%, transparent)", "purpose": "Glow around a lit pad in its goal's net colour." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Default for every state change, reveal and current pulse." },
+      { "name": "ease-in-out", "value": "cubic-bezier(0.65, 0, 0.35, 1)", "purpose": "The start pad's breathing dot." },
+      { "name": "progress-trace", "value": "700ms", "purpose": "Lit progress line extending to the current slide." },
+      { "name": "pulse", "value": "600-900ms", "purpose": "Current pulse travelling along a goal trace to light the next pad." },
+      { "name": "reveal", "value": "400ms", "purpose": "Pad lighting, text and panel reveals." },
+      { "name": "hover", "value": "250ms", "purpose": "Button, link and ring hover transitions." },
+      { "name": "breathe", "value": "2400ms infinite", "purpose": "Start pad dot only; the one loop in the deck chrome." }
+    ],
+    "breakpoints": [
+      { "name": "stage", "value": "1600x900 scaled", "purpose": "Presentation stage; browse mode replaces it on phones and narrow windows." },
+      { "name": "overlay-compact", "value": "700px", "purpose": "Material overlay header stacks the logo above the title." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Start Pad",
+      "kind": "button",
+      "refersTo": "button-start-pad",
+      "description": "Primary call to begin the presentation: ink pill with a breathing gold pad dot.",
+      "html": "<button class=\"ds-start-pad\"><span class=\"ds-sp-dot\"></span>Start the presentation</button>",
+      "css": ".ds-start-pad { display: inline-flex; align-items: center; gap: 14px; height: 56px; padding: 0 26px 0 20px; border: 0; border-radius: 28px; background: #18201b; color: #f3f6f1; font-family: 'Alexandria Variable', 'Readex Pro Variable', system-ui, sans-serif; font-size: 19px; font-weight: 500; cursor: pointer; box-shadow: 0 10px 24px -10px rgba(24,32,27,0.5); transition: transform 0.25s cubic-bezier(0.16,1,0.3,1), box-shadow 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-start-pad:hover { transform: translateY(-2px); box-shadow: 0 14px 28px -10px rgba(24,32,27,0.55); } .ds-start-pad:active { transform: scale(0.98); } .ds-start-pad:focus-visible { outline: 2px solid #a97f22; outline-offset: 3px; } .ds-sp-dot { width: 18px; height: 18px; border-radius: 50%; background: radial-gradient(circle, #18201b 0 26%, #f1d48a 28%, #d2a646 70%); animation: ds-breathe 2.4s cubic-bezier(0.65,0,0.35,1) infinite; } @keyframes ds-breathe { 50% { box-shadow: 0 0 0 6px rgba(210,166,70,0.28); } }"
+    },
+    {
+      "name": "Rail Button",
+      "kind": "button",
+      "refersTo": "button-rail",
+      "description": "Quiet text button in the top rail (board view, language, fullscreen).",
+      "html": "<button class=\"ds-rail-btn\">English</button><button class=\"ds-rail-btn is-on\">Board</button>",
+      "css": ".ds-rail-btn { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border: 0; border-radius: 20px; background: none; color: #3a453e; font-family: 'Readex Pro Variable', system-ui, sans-serif; font-size: 15px; font-weight: 500; cursor: pointer; transition: background-color 0.25s cubic-bezier(0.16,1,0.3,1), color 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-rail-btn:hover { background: #e8ede5; color: #18201b; } .ds-rail-btn:active { background: #dbe2d6; } .ds-rail-btn.is-on { box-shadow: inset 0 0 0 1.5px #18201b; color: #18201b; } .ds-rail-btn:focus-visible { outline: 2px solid #a97f22; outline-offset: 3px; }"
+    },
+    {
+      "name": "Nav Buttons",
+      "kind": "button",
+      "refersTo": "button-nav",
+      "description": "Previous (ringed) and next (filled ink) circles in the bottom rail.",
+      "html": "<div class=\"ds-nav\"><button class=\"ds-nav-btn\" aria-label=\"Previous\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 6l-6 6 6 6\"/></svg></button><button class=\"ds-nav-btn is-next\" aria-label=\"Next\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 6l6 6-6 6\"/></svg></button></div>",
+      "css": ".ds-nav { display: flex; gap: 8px; } .ds-nav-btn { width: 44px; height: 44px; border: 0; border-radius: 50%; display: grid; place-items: center; cursor: pointer; color: #18201b; background: #f3f6f1; box-shadow: inset 0 0 0 1.5px #c9d2c3; transition: box-shadow 0.25s cubic-bezier(0.16,1,0.3,1), transform 0.2s cubic-bezier(0.16,1,0.3,1); } .ds-nav-btn:hover { box-shadow: inset 0 0 0 1.5px #18201b; } .ds-nav-btn:active { transform: scale(0.94); } .ds-nav-btn.is-next { background: #18201b; color: #f3f6f1; box-shadow: none; } .ds-nav-btn:focus-visible { outline: 2px solid #a97f22; outline-offset: 3px; }"
+    },
+    {
+      "name": "Test-Point Link",
+      "kind": "chip",
+      "refersTo": "test-point-link",
+      "description": "Opens the evidence for an achievement; outlined and filled in the goal's net colour.",
+      "html": "<a class=\"ds-tp-link\" href=\"#\" style=\"--net:#3f8f31\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 4l6 6-9 9H5v-6z\"/></svg>Evidence</a>",
+      "css": ".ds-tp-link { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px; border-radius: 19px; font-family: 'Readex Pro Variable', system-ui, sans-serif; font-size: 15px; font-weight: 500; color: #18201b; text-decoration: none; box-shadow: inset 0 0 0 1.5px var(--net); transition: background-color 0.25s cubic-bezier(0.16,1,0.3,1), color 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-tp-link:hover { background: var(--net); color: #fff; } .ds-tp-link:focus-visible { outline: 2px solid #a97f22; outline-offset: 3px; }"
+    },
+    {
+      "name": "Designator Tag",
+      "kind": "chip",
+      "refersTo": "refdes-tag",
+      "description": "Silkscreen refdes naming the current goal chip in the top rail.",
+      "html": "<span class=\"ds-refdes\">U1</span>",
+      "css": ".ds-refdes { display: inline-block; font-family: 'Martian Mono', ui-monospace, monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #18201b; border: 1.5px solid #18201b; border-radius: 4px; padding: 2px 7px 1px; }"
+    },
+    {
+      "name": "Progress Trace",
+      "kind": "nav",
+      "description": "Bottom-rail navigation drawn as a copper trace with one pad per slide; passed pads gold, current pad enlarged with a halo.",
+      "html": "<div class=\"ds-trace\" style=\"--net:#3f8f31\"><span class=\"ds-trace-line\"></span><span class=\"ds-trace-lit\"></span><button class=\"ds-pad is-past\" aria-label=\"Slide 1\"></button><button class=\"ds-pad is-past\" aria-label=\"Slide 2\"></button><button class=\"ds-pad is-current\" aria-label=\"Slide 3\"></button><button class=\"ds-pad\" aria-label=\"Slide 4\"></button><button class=\"ds-pad\" aria-label=\"Slide 5\"></button></div>",
+      "css": ".ds-trace { position: relative; width: 360px; height: 40px; display: flex; align-items: center; justify-content: space-between; } .ds-trace-line, .ds-trace-lit { position: absolute; inset-inline-start: 7px; top: 50%; height: 3px; margin-top: -1.5px; border-radius: 2px; } .ds-trace-line { inset-inline-end: 7px; background: #d7b190; } .ds-trace-lit { width: 50%; background: var(--net); transition: width 0.7s cubic-bezier(0.16,1,0.3,1); } .ds-pad { position: relative; width: 14px; height: 14px; padding: 0; border: 0; border-radius: 50%; cursor: pointer; background: #f3f6f1; box-shadow: inset 0 0 0 2.5px #d7b190; transition: transform 0.3s cubic-bezier(0.16,1,0.3,1), box-shadow 0.4s, background-color 0.4s; } .ds-pad:hover { transform: scale(1.35); } .ds-pad.is-past { background: #d2a646; box-shadow: inset 0 0 0 2.5px #a97f22; } .ds-pad.is-current { transform: scale(1.45); background: #f1d48a; box-shadow: inset 0 0 0 2.5px #a97f22, 0 0 0 4px rgba(63,143,49,0.25); } .ds-pad:focus-visible { outline: 2px solid #a97f22; outline-offset: 3px; }"
+    },
+    {
+      "name": "Achievement Row",
+      "kind": "custom",
+      "description": "Signature goal-net row: a lit ENIG pad branching off the goal trace, mono number, achievement text.",
+      "html": "<div class=\"ds-ach\" style=\"--net:#3f8f31\"><span class=\"ds-ach-trace\"></span><span class=\"ds-ach-pad\"></span><span class=\"ds-ach-num\">01</span><p class=\"ds-ach-text\">Providing technical support and guidance to students in choosing graduation project ideas.</p></div>",
+      "css": ".ds-ach { display: grid; grid-template-columns: 40px 26px 34px minmax(0, 46ch); align-items: center; column-gap: 14px; min-height: 56px; background: #f3f6f1; padding: 8px 16px; } .ds-ach-trace { height: 4px; border-radius: 2px; background: var(--net); } .ds-ach-pad { width: 26px; height: 26px; border-radius: 50%; background: radial-gradient(circle, #f3f6f1 0 22%, #f1d48a 24%, #d2a646 60%, #a97f22 100%); box-shadow: 0 0 0 4px color-mix(in srgb, var(--net) 22%, transparent), 0 2px 5px -1px rgba(24,32,27,0.3); } .ds-ach-num { font-family: 'Martian Mono', ui-monospace, monospace; font-size: 14px; font-weight: 600; color: var(--net); } .ds-ach-text { margin: 0; font-family: 'Readex Pro Variable', system-ui, sans-serif; font-size: 21px; line-height: 1.55; color: #18201b; }"
+    },
+    {
+      "name": "Evidence Panel",
+      "kind": "card",
+      "refersTo": "evidence-panel",
+      "description": "Column on multi-evidence slides; a mask-edge ring at rest, a net ring and soft lift when its pad is lit.",
+      "html": "<div class=\"ds-ev-col is-on\" style=\"--net:#1b7fb5\"><span class=\"ds-tp\"><span class=\"ds-tp-ring\"></span>TP2</span><h3 class=\"ds-ev-title\">Field visit report</h3><p class=\"ds-ev-text\">Students linked theory to practice during the hospital visit.</p></div>",
+      "css": ".ds-ev-col { display: flex; flex-direction: column; gap: 10px; max-width: 360px; padding: 16px 18px 14px; border-radius: 18px; background: rgba(255,255,255,0.5); box-shadow: inset 0 0 0 1px #c9d2c3; transition: box-shadow 0.5s cubic-bezier(0.16,1,0.3,1), background-color 0.5s; } .ds-ev-col.is-on { background: rgba(255,255,255,0.82); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--net) 45%, transparent), 0 14px 30px -20px rgba(24,32,27,0.3); } .ds-tp { display: inline-flex; align-items: center; gap: 8px; font-family: 'Readex Pro Variable', system-ui, sans-serif; font-size: 13px; font-weight: 600; color: #18201b; } .ds-tp-ring { width: 14px; height: 14px; border-radius: 50%; border: 3px solid #d2a646; background: #f3f6f1; box-shadow: 0 0 0 1px #a97f22; } .ds-ev-title { margin: 0; font-family: 'Alexandria Variable', system-ui, sans-serif; font-size: 21px; font-weight: 600; line-height: 1.4; color: #18201b; } .ds-ev-text { margin: 0; font-family: 'Readex Pro Variable', system-ui, sans-serif; font-size: 17px; line-height: 1.65; color: #3a453e; }"
+    },
+    {
+      "name": "Material Card",
+      "kind": "card",
+      "refersTo": "material-card",
+      "description": "Entry point to a rebuilt document or deck: art well, icon tile, title, ink Open pill; lifts with a net ring on hover.",
+      "html": "<button class=\"ds-mc\" style=\"--net:#c41f27\"><span class=\"ds-mc-art\"></span><span class=\"ds-mc-body\"><span class=\"ds-mc-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"3\" width=\"14\" height=\"18\" rx=\"2\"/><path d=\"M9 8h6M9 12h6M9 16h4\"/></svg></span><span class=\"ds-mc-title\">JFET worksheet</span><span class=\"ds-mc-sub\">Interactive rebuild</span><span class=\"ds-mc-open\">Open</span></span></button>",
+      "css": ".ds-mc { display: grid; grid-template-rows: 140px auto; width: 320px; padding: 0; border: 0; text-align: start; cursor: pointer; border-radius: 16px; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px #c9d2c3, 0 18px 34px -22px rgba(24,32,27,0.45); transition: transform 0.35s cubic-bezier(0.16,1,0.3,1), box-shadow 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-mc:hover { transform: translateY(-3px); box-shadow: 0 0 0 1.5px var(--net), 0 24px 40px -22px rgba(24,32,27,0.5); } .ds-mc:focus-visible { outline: 2px solid #a97f22; outline-offset: 3px; } .ds-mc-art { background: #e8ede5; } .ds-mc-body { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; padding: 16px 20px 18px; align-items: center; } .ds-mc-icon { grid-row: span 2; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; color: var(--net); background: color-mix(in srgb, var(--net) 10%, #fff); } .ds-mc-title { font-family: 'Alexandria Variable', system-ui, sans-serif; font-size: 20px; font-weight: 600; color: #18201b; } .ds-mc-sub { font-family: 'Readex Pro Variable', system-ui, sans-serif; font-size: 15px; color: #5d6a61; } .ds-mc-open { grid-column: 1 / -1; margin-top: 10px; justify-self: start; display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 20px; background: #18201b; color: #f3f6f1; font-family: 'Readex Pro Variable', system-ui, sans-serif; font-size: 15px; font-weight: 500; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Live Circuit Board",
+    "overview": "The whole presentation is a populated printed circuit board seen from above. The ground is white solder mask with a faint copper dot pour; content sits on it the way components sit on a board. Each goal is an IC package with a silkscreen designator (U1 to U4), each achievement is a round ENIG gold pad on that goal's net, and each piece of evidence is a test point. Advancing a slide sends current along a copper trace and lights the next pad. The board metaphor is structural, not decorative: every recurring device (trace, pad, test-point ring, designator tag, mounting hole) carries meaning about where the viewer is in the year.\n\nThe register is a technical drawing presented to evaluators: light, precise, and calm, with dense but legible Arabic-first text set large enough for a projector at 1600 by 900. Colour is mostly neutral board and ink; the four net colours, taken from the college logo, are the only saturated hues and each one belongs to one goal. Depth is shallow and physical (a stage card lifted off the desk, chip packages with a soft drop shadow, frames with a contact shadow), never glassy.",
+    "keyCharacteristics": [
+      "Fixed 1600 by 900 stage scaled to the viewport, with an 84px top rail, 64px bottom rail and four gold mounting holes at the corners; phones switch to a scrolling browse mode.",
+      "White solder mask ground with a 24px copper dot grid.",
+      "One net colour per goal, used for its trace, lit pad halo, link outlines and numbering.",
+      "Copper means unlit or pending; gold means lit, done, or here.",
+      "Alexandria for display, Readex Pro for reading, Martian Mono only for designators and counts.",
+      "Bilingual and mirrored: Arabic RTL by default, English LTR; logical properties throughout.",
+      "Motion is current flow: exponential ease-out, traces and pulses at 600 to 900ms, reveals at about 400ms."
+    ],
+    "rules": [
+      { "name": "The Copper Then Gold Rule", "body": "Copper is the off state and gold is the on state, everywhere: traces, pads, rails, scrubbers. Nothing else lights gold, and nothing that is lit stays copper.", "section": "colors" },
+      { "name": "The One Net Per Goal Rule", "body": "A goal's colour appears only on that goal's slides and its own map lane; the four colours appear together only where all four goals are summarized (the map, the closing bus, the four-segment byline stripe). Components read colour from `--net`, never from a hard-coded hue.", "section": "colors" },
+      { "name": "The Silkscreen Rule", "body": "Martian Mono is reserved for things a board would print in silkscreen: designators, numbers, counts. It never sets a sentence or a heading.", "section": "typography" },
+      { "name": "The Projector Floor Rule", "body": "On the stage, reading text stays at 17px or larger and achievement text at 21px or larger; browse mode on phones may drop to 16px.", "section": "typography" },
+      { "name": "The No Overlap Rule", "body": "Text is never laid over imagery or the 3D scene; the cover is a split with the title column (640px) beside the board, not on it.", "section": "layout" },
+      { "name": "The Stand-Off Rule", "body": "Only parts that would sit above a real board cast a shadow. Panels, lanes and tags are rings on the mask, not floating cards.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** set every surface on the solder mask (#f3f6f1) with the 24px copper dot pour; the overlay and stage share it.",
+      "**Do** route colour through `--net` so a component lights in its goal's colour automatically.",
+      "**Do** show progress as current: a trace lighting from copper to the net colour and a pad turning gold, with exponential ease-out (cubic-bezier(0.16, 1, 0.3, 1)).",
+      "**Do** keep the logo strip in the top rail of every slide and every material overlay.",
+      "**Do** write layout with logical properties and mirror directional SVG and arrows for RTL.",
+      "**Do** keep Martian Mono to designators, counters and numbers."
+    ],
+    "donts": [
+      "**Don't** lay text over the 3D board, imagery or video; split the space instead.",
+      "**Don't** use gold for anything that is not lit, done, current or a test point.",
+      "**Don't** introduce a fifth saturated hue; the four nets plus copper and gold are the whole chromatic range.",
+      "**Don't** use ink-4 (#8a958d) for reading text; it is for inactive marks only.",
+      "**Don't** float panels with drop shadows; separate them with inset rings and reserve shadows for chips, frames, cards and the stage.",
+      "**Don't** loop motion in the deck, apart from the start pad's slow breathing dot; continuous motion belongs only to explanatory diagrams inside rebuilt materials.",
+      "**Don't** use emoji or em dashes in any interface text."
+    ]
+  }
+}

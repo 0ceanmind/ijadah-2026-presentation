@@ -7,3 +7,6 @@ Presentation1.pptx
 .impeccable/mocks
 .impeccable/config.local.json
 source/videos
+
+.vercel
+.env*
