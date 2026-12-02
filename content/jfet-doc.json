@@ -1,0 +1,323 @@
+{
+  "header": {
+    "en": [
+      "Sultanate of Oman",
+      "Ministry of Labour",
+      "General Directorate of Vocational Colleges"
+    ],
+    "ar": [
+      "سلطنة عمان",
+      "وزارة العمل",
+      "المديرية العامة للكليات المهنية"
+    ],
+    "logoCaption": {
+      "ar": "التعليم والتدريب المهني",
+      "en": "Vocational Education&Training"
+    },
+    "image": "image1.png"
+  },
+  "title": "JFET Symbols and Full Names",
+  "symbols": [
+    {
+      "symbol": "I_{D}",
+      "name": "Drain Current"
+    },
+    {
+      "symbol": "I_{S}",
+      "name": "Source Current"
+    },
+    {
+      "symbol": "I_{G}",
+      "name": "Gate Current"
+    },
+    {
+      "symbol": "I_{DSS}",
+      "name": "Drain-to-Source Saturation Current at V_{GS} = 0"
+    },
+    {
+      "symbol": "I_{R1}",
+      "name": "Current Through Resistor R_{1}"
+    },
+    {
+      "symbol": "I_{R2}",
+      "name": "Current Through Resistor R_{2}"
+    },
+    {
+      "symbol": "V_{D}",
+      "name": "Drain Voltage"
+    },
+    {
+      "symbol": "V_{S}",
+      "name": "Source Voltage"
+    },
+    {
+      "symbol": "V_{G}",
+      "name": "Gate Voltage"
+    },
+    {
+      "symbol": "V_{DS}",
+      "name": "Drain-to-Source Voltage"
+    },
+    {
+      "symbol": "V_{GS}",
+      "name": "Gate-to-Source Voltage"
+    },
+    {
+      "symbol": "V_{GS(off)}",
+      "name": "Gate-to-Source Cutoff Voltage"
+    },
+    {
+      "symbol": "V_{P}",
+      "name": "Pinch-Off Voltage"
+    },
+    {
+      "symbol": "V_{DD}",
+      "name": "Drain Supply Voltage"
+    },
+    {
+      "symbol": "V_{GG}",
+      "name": "Gate Bias Supply Voltage"
+    },
+    {
+      "symbol": "V_{RD}",
+      "name": "Voltage Across Drain Resistor"
+    },
+    {
+      "symbol": "V_{RS}",
+      "name": "Voltage Across Source Resistor"
+    },
+    {
+      "symbol": "V_{R1}",
+      "name": "Voltage Across Resistor R_{1}"
+    },
+    {
+      "symbol": "V_{R2}",
+      "name": "Voltage Across Resistor R_{2}"
+    },
+    {
+      "symbol": "R_{D}",
+      "name": "Drain Resistor"
+    },
+    {
+      "symbol": "R_{S}",
+      "name": "Source Resistor"
+    },
+    {
+      "symbol": "R_{G}",
+      "name": "Gate Resistor"
+    },
+    {
+      "symbol": "R_{1}",
+      "name": "Resistor 1"
+    },
+    {
+      "symbol": "R_{2}",
+      "name": "Resistor 2"
+    },
+    {
+      "symbol": "D",
+      "name": "Drain"
+    },
+    {
+      "symbol": "G",
+      "name": "Gate"
+    },
+    {
+      "symbol": "S",
+      "name": "Source"
+    },
+    {
+      "symbol": "FET",
+      "name": "Field-Effect Transistor"
+    },
+    {
+      "symbol": "JFET",
+      "name": "Junction Field-Effect Transistor"
+    }
+  ],
+  "sections": [
+    {
+      "title": "FET Voltage Divider Bias – Formulas",
+      "circuitImage": "image2.png",
+      "formulas": [
+        "V_{G} = [R_{2} / (R_{1} + R_{2})] × V_{DD}",
+        "V_{S} = I_{S}R_{S} ≈ I_{D}R_{S}",
+        "V_{GS} = V_{G} − V_{S}",
+        "I_{G} ≈ 0 (gate current is very small)",
+        "I_{D} = I_{DSS} (1 − V_{GS} / V_{P})^{2}",
+        "V_{D} = V_{DD} − I_{D}R_{D}",
+        "V_{DS} = V_{D} − V_{S}",
+        "V_{DS} = V_{DD} − I_{D}(R_{D} + R_{S})",
+        "V_{RD} = I_{D}R_{D}   V_{RS} = I_{D}R_{S}",
+        "V_{GS(off)} = V_{P} (negative for n-channel)"
+      ],
+      "notes": [
+        "At cutoff: V_{GS} = V_{P} and I_{D} = 0"
+      ]
+    },
+    {
+      "title": "FET Self-Bias Circuit – Formulas",
+      "circuitImage": "image3.png",
+      "formulas": [
+        "I_{G} ≈ 0 (gate current is very small)",
+        "V_{G} = 0",
+        "V_{S} = I_{S}R_{S} ≈ I_{D}R_{S}",
+        "V_{GS} = V_{G} − V_{S} = − I_{D}R_{S}",
+        "I_{D} = I_{DSS} (1 − V_{GS} / V_{P})^{2}",
+        "V_{D} = V_{DD} − I_{D}R_{D}",
+        "V_{DS} = V_{D} − V_{S} = V_{DD} − I_{D}(R_{D} + R_{S})",
+        "At cutoff: V_{GS} = V_{P} and I_{D} = 0"
+      ],
+      "notes": [
+        "V_{P} = V_{GS(off)} (negative for n-channel)",
+        "I_{DSS} = drain current at V_{GS} = 0"
+      ]
+    },
+    {
+      "title": "FET Fixed-Bias Formulas",
+      "circuitImage": "image4.png",
+      "formulas": [
+        "I_{G} ≈ 0 (gate current is very small)",
+        "V_{S} = 0",
+        "V_{G} = −V_{GG}",
+        "V_{GS} = V_{G} − V_{S} = −V_{GG}",
+        "I_{D} = I_{DSS} (1 − V_{GS} / V_{P})^{2}",
+        "V_{D} = V_{DD} − I_{D} R_{D}",
+        "V_{DS} = V_{D} − V_{S} = V_{DD} − I_{D} R_{D}",
+        "At cutoff: V_{GS} = V_{P} and I_{D} = 0"
+      ],
+      "notes": [
+        "V_{P} = V_{GS(off)} (negative for n-channel)",
+        "I_{DSS} = drain current at V_{GS} = 0"
+      ]
+    }
+  ],
+  "problemsTitle": "Solved Problems on Field Effect Transistors",
+  "problems": [
+    {
+      "n": 1,
+      "text": "A JFET has the following parameters: I_{DSS} = 32 mA ; V_{GS(off)} = – 8V ; V_{GS} = – 4.5 V. Find the value of drain current.",
+      "figure": null,
+      "figureValues": null
+    },
+    {
+      "n": 2,
+      "text": "A JFET has a drain current of 5 mA. If I_{DSS} = 10 mA and V_{GS(off)} = – 6 V, find the value of (i) V_{GS} and (ii) V_{P}.",
+      "figure": null,
+      "figureValues": null
+    },
+    {
+      "n": 3,
+      "text": "Determine the value of drain current for the circuit shown in Fig.",
+      "figure": "image5.png",
+      "figureValues": {
+        "V_{DD}": "+V_{DD} (no value shown)",
+        "R_{D}": "shown, no value",
+        "V_{GS}": "2 V (battery between gate and ground)",
+        "V_{GS(off)}": "−6 V",
+        "I_{DSS}": "3 mA"
+      }
+    },
+    {
+      "n": 4,
+      "text": "A JFET in Fig. 4 has values of V_{GS(off)} = – 8V and I_{DSS} = 16 mA. Determine the values of V_{GS}, I_{D} and V_{DS} for the circuit.",
+      "figure": "image6.png",
+      "figureValues": {
+        "V_{DD}": "+10 V",
+        "R_{D}": "2.2 kΩ",
+        "R_{G}": "1 MΩ",
+        "gate supply": "−5 V (at bottom of R_{G}, unlabelled)",
+        "other": "input and output coupling capacitors"
+      }
+    },
+    {
+      "n": 5,
+      "text": "Find V_{DS} and V_{GS} in Fig , given that I_{D} = 5 mA.",
+      "figure": "image7.png",
+      "figureValues": {
+        "V_{DD}": "+15 V",
+        "R_{D}": "1 kΩ",
+        "R_{S}": "470 Ω",
+        "V_{G}": "0 V",
+        "R_{G}": "shown, no value"
+      }
+    },
+    {
+      "n": 6,
+      "text": "The transfer characteristic of a JFET reveals that when V_{GS} = – 5V, I_{D} = 6.25 mA. Determine the value of R_{S} required.",
+      "figure": null,
+      "figureValues": null
+    },
+    {
+      "n": 7,
+      "text": "Determine the value of R_{S} required to self-bias a p-channel JFET with I_{DSS} = 25 mA, V_{GS(off)} = 15 V and V_{GS} = 5V.",
+      "figure": null,
+      "figureValues": null
+    },
+    {
+      "n": 8,
+      "text": "Select resistor values in Fig. to set up an approximate midpoint bias. The JFET parameters are : I_{DSS} = 15 mA and V_{GS(off)} = – 8V. The voltage V_{D} should be 6V (one-half of V_{DD}).",
+      "figure": "image8.png",
+      "figureValues": {
+        "V_{DD}": "+12 V",
+        "R_{D}": "shown, no value",
+        "R_{S}": "shown, no value",
+        "R_{G}": "shown, no value"
+      }
+    },
+    {
+      "n": 9,
+      "text": "In a self-bias n-channel JFET, the operating point is to be set at I_{D} = 1.5 mA and V_{DS} = 10 V. The JFET parameters are I_{DSS} = 5 mA and V_{GS(off)} = − 2 V. Find the values of R_{S} and R_{D}. Given that V_{DD} = 20 V.",
+      "figure": "image9.png",
+      "figureValues": {
+        "V_{DD}": "+20 V",
+        "R_{D}": "shown, no value",
+        "R_{S}": "shown, no value",
+        "R_{G}": "shown, no value",
+        "C_{S}": "source bypass capacitor",
+        "labels": "I_{D}, V_{DS}, V_{S}"
+      }
+    },
+    {
+      "n": 10,
+      "text": "In the JFET circuit shown in Fig. 8, find (i) V_{DS} and (ii) V_{GS}",
+      "figure": "image10.png",
+      "figureValues": {
+        "V_{DD}": "+30 V",
+        "R_{D}": "5 kΩ",
+        "I_{D}": "2.5 mA",
+        "R_{S}": "200 Ω",
+        "C_{S}": "source bypass capacitor"
+      }
+    },
+    {
+      "n": 11,
+      "text": "Determine I_{D} and V_{GS} for the JFET with voltage-divider bias in Fig , given that V_{D} = 7V.",
+      "figure": "image11.png",
+      "figureValues": {
+        "V_{DD}": "+12 V",
+        "R_{1}": "6.8 MΩ",
+        "R_{2}": "1 MΩ",
+        "R_{D}": "3.3 kΩ",
+        "R_{S}": "1.8 kΩ"
+      }
+    },
+    {
+      "n": 12,
+      "text": "In an n-channel JFET biased by potential divider method, it is desired to set the operating point at I_{D} = 2.5 mA and V_{DS} = 8V. If V_{DD} = 30 V, R_{1} = 1 MΩ and R_{2} = 500 kΩ, find the value of R_{S}. The parameters of JFET are I_{DSS} = 10 mA and V_{GS(off)} = – 5 V.",
+      "figure": "image12.png",
+      "figureValues": {
+        "V_{DD}": "+30 V",
+        "R_{1}": "1 MΩ",
+        "R_{2}": "500 kΩ",
+        "I_{D}": "2.5 mA",
+        "V_{DS}": "8 V",
+        "R_{D}": "shown, no value",
+        "R_{S}": "shown, no value",
+        "C_{S}": "source bypass capacitor",
+        "labels": "V_{2} (voltage across R_{2}), V_{GS}"
+      }
+    }
+  ],
+  "notes": "Header: the document has no header text; the English/Arabic lines and logo caption are transcribed from the header image image1.png (VET logo in the centre). Symbols: 29 rows; plain text 'VGS' in the I_{DSS} row and 'R1'/'R2' in names were normalised. Formulas: numbering prefixes ('1.', '2.' ...) stripped, order preserved; unnumbered lines placed in notes. Voltage-divider item 9 holds two formulas on one line (V_{RD} and V_{RS}), kept as one string separated by three spaces. Source typos normalised only in notation: voltage-divider item 5 had 'Vɢ_S' (rendered V_{GS}); items 7/8 had plain 'VS'/'RS'; 'V_{GS}(off)' became V_{GS(off)}. '²' written as ^{2}. Problems: 12 numbered list items (numId 4); title has no number. Problem 4 says 'Fig. 4' and problem 10 says 'Fig. 8' (textbook figure numbers, not this document's); problems 3, 5, 8, 11 say just 'Fig.'. Figures assigned by paragraph order: image8 sits before problem 8's text in the same paragraph; all other figures follow their problem. Problem 3 figure (image5): V_{GS} battery is labelled 2 V without a visible sign, V_{DD} has no value. Problem 7 states V_{GS(off)} = 15 V and V_{GS} = 5V (positive, p-channel) as written. Dash characters in values ('–' en dash vs '−' minus) kept as in the source. image11.png (problem 11) carries a hyperlink in the docx to an external electronicspost.com image; ignored."
+}

@@ -1,0 +1,1145 @@
+/* JFET summary sheet: native rebuild of the Word document on the board language. All classes are prefixed jf-. */
+
+.jf {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 236px minmax(0, 1fr);
+  min-height: 0;
+}
+.jf sub,
+.jf sup {
+  font-size: 0.68em;
+  line-height: 0;
+}
+
+/* ---------- Section index (side rail, becomes a strip on narrow screens) ---------- */
+.jf-index {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 16px 20px;
+  border-inline-end: 1px solid var(--mask-edge);
+  background: var(--mask);
+  overflow-y: auto;
+  min-height: 0;
+}
+.jf-index ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+.jf-index ol::before,
+.jf-index ol::after {
+  content: '';
+  position: absolute;
+  inset-inline-start: 11px;
+  top: 24px;
+  width: 2px;
+  border-radius: 1px;
+}
+.jf-index ol::before {
+  bottom: 24px;
+  background: var(--mask-edge);
+}
+.jf-index ol::after {
+  height: calc(var(--p, 0) * (100% - 48px));
+  background: var(--copper);
+  transition: height 0.6s var(--ease-out);
+}
+.jf-index-btn {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  padding: 4px 8px 4px 0;
+  border-radius: 10px;
+  color: var(--ink-2);
+  font-size: 15px;
+  line-height: 1.35;
+  text-align: start;
+  transition: color 0.25s var(--ease-out), background-color 0.25s var(--ease-out);
+}
+[dir='rtl'] .jf-index-btn {
+  padding: 4px 0 4px 8px;
+}
+.jf-index-btn:hover {
+  color: var(--ink);
+  background: var(--mask-2);
+}
+.jf-index-pad {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin-inline-start: 4px;
+  border-radius: 50%;
+  background: var(--mask);
+  box-shadow: inset 0 0 0 2px var(--mask-edge);
+  transition: background-color 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+.jf-index-btn.is-past .jf-index-pad {
+  background: var(--copper-dim);
+  box-shadow: inset 0 0 0 2px var(--copper);
+}
+.jf-index-btn.is-current {
+  color: var(--ink);
+  font-weight: 600;
+}
+.jf-index-btn.is-current .jf-index-pad {
+  background: var(--gold);
+  box-shadow: inset 0 0 0 2px var(--gold-deep), 0 0 0 4px var(--gold-hi);
+}
+.jf-keys {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-3);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.jf-keys kbd {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--mask-2);
+  box-shadow: inset 0 -1px 0 var(--mask-edge), inset 0 0 0 1px var(--mask-edge);
+  color: var(--ink-2);
+}
+
+/* ---------- Scroll column ---------- */
+.jf-scroll {
+  min-height: 0;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  outline: none;
+}
+.jf-doc {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 28px 48px 160px;
+}
+.jf-sec {
+  padding: 44px 0 52px;
+  border-top: 1px solid var(--mask-edge);
+}
+.jf-sec:first-child {
+  border-top: 0;
+  padding-top: 8px;
+}
+.jf-h {
+  font-size: clamp(24px, 2.1vw, 34px);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink);
+  margin-bottom: 26px;
+}
+
+/* ---------- Official header ---------- */
+.jf-official {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 32px;
+  padding: 26px 36px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px var(--mask-edge);
+}
+.jf-official-en,
+.jf-official-ar {
+  display: grid;
+  gap: 4px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+}
+.jf-official-en {
+  font-size: 17px;
+}
+.jf-official-ar {
+  font-size: 20px;
+}
+.jf-vet {
+  --s: 1;
+  width: calc(152px * var(--s));
+  height: calc(133px * var(--s));
+  background-image: url('/media/jfet/image1.webp');
+  background-repeat: no-repeat;
+  background-size: calc(987px * var(--s)) calc(150px * var(--s));
+  background-position: calc(-440px * var(--s)) calc(-12px * var(--s));
+  mix-blend-mode: multiply;
+}
+
+/* ---------- Symbols glossary ---------- */
+.jf-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-bottom: 18px;
+}
+.jf-filter-field {
+  flex: 1 1 280px;
+  max-width: 480px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 18px;
+  border-radius: 24px;
+  background: var(--mask);
+  box-shadow: inset 0 0 0 1.5px var(--mask-edge);
+  color: var(--ink-3);
+  transition: box-shadow 0.25s var(--ease-out);
+}
+.jf-filter-field:focus-within {
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+.jf-filter-field input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  outline: none;
+}
+.jf-filter-field input::placeholder {
+  color: var(--ink-3);
+}
+.jf-filter-count {
+  color: var(--ink-3);
+  font-size: 14px;
+}
+.jf-syms {
+  margin: 0;
+  columns: 2;
+  column-gap: 48px;
+}
+.jf-sym {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 16px;
+  align-items: baseline;
+  padding: 11px 6px;
+  border-bottom: 1px solid var(--mask-3);
+  break-inside: avoid;
+}
+.jf-sym dt {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.jf-sym dd {
+  margin: 0;
+  font-size: 16px;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+.jf-empty {
+  padding: 24px 6px;
+  color: var(--ink-3);
+}
+
+/* ---------- Bias sections ---------- */
+.jf-bias {
+  display: grid;
+  grid-template-columns: minmax(320px, 430px) minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+.jf-bias-fig {
+  position: sticky;
+  top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.jf-board {
+  border-radius: 16px;
+  background: var(--mask);
+  box-shadow: inset 0 0 0 1px var(--mask-edge);
+  padding: 12px;
+}
+.jf-sch {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100dvh - 68px - 150px);
+}
+
+/* schematic drawing */
+.jf-w,
+.jf-arrow,
+.jf-halo,
+.jf-chan,
+.jf-cell,
+.jf-axis,
+.jf-grid,
+.jf-curve,
+.jf-cutoff,
+.jf-guide,
+.jf-proj {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.jf-w {
+  stroke: var(--copper);
+  stroke-width: 2.6;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.1s var(--ease-out), stroke-width 0.3s var(--ease-out), opacity 0.35s var(--ease-out);
+}
+.jf-w-ink {
+  stroke: var(--ink);
+}
+.jf-w-node {
+  stroke: var(--net-1);
+}
+.jf-board.is-seen .jf-w {
+  stroke-dashoffset: 0;
+}
+.jf-halo {
+  stroke: var(--gold-hi);
+  stroke-width: 0;
+  opacity: 0;
+  transition: opacity 0.35s var(--ease-out);
+}
+.jf-arrow {
+  stroke: var(--net-2);
+  stroke-width: 2.4;
+}
+.jf-chan {
+  stroke: var(--ink);
+  stroke-width: 4;
+}
+.jf-arrowhead {
+  fill: var(--ink);
+}
+.jf-pkg {
+  fill: var(--net-2-soft);
+  stroke: var(--ink);
+  stroke-width: 1.6;
+}
+.jf-cell {
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+.jf-pad-gold {
+  fill: var(--gold);
+  stroke: var(--gold-deep);
+  stroke-width: 1.2;
+}
+.jf-pad-node {
+  fill: var(--net-1);
+}
+.jf-term {
+  fill: var(--mask);
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.jf-sch text {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  fill: var(--ink);
+  transition: fill 0.3s var(--ease-out);
+}
+.jf-lab {
+  font-size: 16px;
+}
+.jf-vlab {
+  fill: var(--net-3) !important;
+}
+.jf-pol {
+  font-size: 19px;
+  fill: var(--net-3) !important;
+}
+/* everything except traces fades in after the traces start drawing */
+.jf-board .jf-sch :is(text, .jf-pkg, .jf-pad, .jf-arrow, .jf-chan, .jf-arrowhead, .jf-cell, .jf-term) {
+  opacity: 0;
+  transition: opacity 0.5s var(--ease-out) 0.45s;
+}
+.jf-board.is-seen .jf-sch :is(text, .jf-pkg, .jf-pad, .jf-arrow, .jf-chan, .jf-arrowhead, .jf-cell, .jf-term) {
+  opacity: 1;
+}
+.jf-board.is-seen .jf-p.is-dim > :not(text, .jf-halo) {
+  opacity: 0.26;
+  transition-delay: 0s;
+}
+.jf-board.is-seen .jf-p.is-dim > text {
+  fill: var(--ink-3);
+}
+.jf-p.is-hot .jf-halo {
+  opacity: 1;
+  stroke-width: 12;
+  animation: jf-halo-in 0.7s var(--ease-out) both;
+}
+.jf-p.is-hot .jf-w {
+  stroke-width: 3.4;
+}
+.jf-p.is-hot text {
+  paint-order: stroke;
+  stroke: var(--gold-hi);
+  stroke-width: 7px;
+  stroke-linejoin: round;
+}
+.jf-p.is-hot .jf-pkg {
+  fill: var(--gold-hi);
+}
+@keyframes jf-halo-in {
+  from {
+    stroke-width: 0;
+  }
+  to {
+    stroke-width: 12;
+  }
+}
+
+/* active formula readout (phone), step controls */
+.jf-now {
+  display: none;
+}
+.jf-stepbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  padding: 2px 2px;
+}
+.jf-stepinfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.jf-stepcount {
+  font-size: 14px;
+  color: var(--ink-2);
+  line-height: 1.2;
+}
+.jf-meter {
+  display: flex;
+  gap: 3px;
+}
+.jf-meter i {
+  width: 12px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--mask-3);
+  transition: background-color 0.3s var(--ease-out);
+}
+.jf-meter i.is-on {
+  background: var(--copper);
+}
+.jf-chip {
+  margin-inline-start: auto;
+  height: 38px;
+  padding: 0 16px;
+  border-radius: 19px;
+  font-size: 14px;
+  color: var(--ink-2);
+  background: var(--mask);
+  box-shadow: inset 0 0 0 1.5px var(--mask-edge);
+  transition: box-shadow 0.25s var(--ease-out), color 0.25s var(--ease-out);
+}
+.jf-chip:hover {
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+
+/* formula list */
+.jf-fx-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.jf-fx-btn {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 56px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  text-align: start;
+  transition: background-color 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+.jf-fx-btn:hover {
+  background: var(--mask-2);
+}
+.jf-fx.is-active .jf-fx-btn {
+  background: var(--mask);
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+.jf-num {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-3);
+  background: var(--mask);
+  box-shadow: inset 0 0 0 1.5px var(--copper-dim);
+  transition: background-color 0.35s var(--ease-out), color 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out);
+}
+.jf-fx.is-shown .jf-num {
+  background: var(--gold);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1.5px var(--gold-deep);
+}
+.jf-fx.is-active .jf-num {
+  box-shadow: inset 0 0 0 1.5px var(--gold-deep), 0 0 0 4px var(--gold-hi);
+}
+.jf-fx-slot {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  align-items: center;
+}
+.jf-fx-slot > * {
+  grid-area: 1 / 1;
+}
+.jf-fx-text {
+  font-family: var(--font-display);
+  font-size: 21px;
+  line-height: 1.45;
+  color: var(--ink);
+  clip-path: inset(0 100% 0 0);
+  opacity: 0;
+  transition: clip-path 0.65s var(--ease-out), opacity 0.3s var(--ease-out);
+}
+[dir='rtl'] > .jf-fx-slot > .jf-fx-text,
+.jf-fx-btn[dir='rtl'] .jf-fx-text {
+  clip-path: inset(0 0 0 100%);
+}
+.jf-fx-text.is-chrome {
+  font-family: var(--font-body);
+  font-size: 17px;
+}
+.jf-fx.is-shown .jf-fx-text {
+  clip-path: inset(0 0 0 0);
+  opacity: 1;
+}
+.jf-fx-part + .jf-fx-part {
+  margin-left: 2.4em;
+}
+.jf-fx-ghost {
+  height: 0;
+  width: min(60%, 320px);
+  border-top: 2px dashed var(--copper-dim);
+  transition: opacity 0.3s var(--ease-out);
+}
+.jf-fx.is-shown .jf-fx-ghost {
+  opacity: 0;
+}
+.jf-link {
+  display: inline-flex;
+  margin: 2px 0 8px 60px;
+  font-size: 14px;
+  color: var(--ink-2);
+  text-decoration: underline;
+  text-decoration-color: var(--copper);
+  text-underline-offset: 0.25em;
+}
+.jf-link:hover {
+  color: var(--ink);
+}
+.jf-notes {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: var(--mask);
+  box-shadow: inset 0 0 0 1px var(--mask-edge);
+  display: grid;
+  gap: 6px;
+  font-size: 17px;
+  color: var(--ink-2);
+}
+.jf-notes li {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+}
+.jf-notes li::before {
+  content: '';
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--copper);
+  transform: translateY(-2px);
+}
+
+/* ---------- Transfer curve aid ---------- */
+.jf-aid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+.jf-aid-plot {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.jf-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+}
+.jf-chart.is-live {
+  touch-action: none;
+  cursor: crosshair;
+}
+.jf-grid {
+  stroke: var(--mask-3);
+  stroke-width: 1;
+}
+.jf-axis {
+  stroke: var(--ink);
+  stroke-width: 1.6;
+}
+.jf-tick,
+.jf-axlab,
+.jf-mark,
+.jf-qlab {
+  font-family: var(--font-mono);
+  fill: var(--ink-2);
+}
+.jf-tick {
+  font-size: 13px;
+}
+.jf-axlab {
+  font-size: 15px;
+  font-weight: 600;
+}
+.jf-mark {
+  font-size: 15px;
+  font-weight: 600;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--mask);
+  stroke-width: 6px;
+  stroke-linejoin: round;
+}
+.jf-qlab {
+  font-size: 18px;
+  font-weight: 600;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--mask);
+  stroke-width: 6px;
+}
+.jf-curve {
+  stroke: var(--copper);
+  stroke-width: 3.6;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.1s var(--ease-out);
+}
+.jf-cutoff {
+  stroke: var(--ink-3);
+  stroke-width: 3;
+  stroke-dasharray: 2 8;
+  opacity: 0;
+  transition: opacity 0.4s var(--ease-out) 0.6s;
+}
+.jf-aid-curve.is-on .jf-curve {
+  stroke-dashoffset: 0;
+}
+.jf-aid-curve.is-on .jf-cutoff {
+  opacity: 1;
+}
+.jf-aid-mark {
+  opacity: 0;
+  transition: opacity 0.4s var(--ease-out);
+}
+.jf-aid-mark.is-on {
+  opacity: 1;
+}
+.jf-guide {
+  stroke: var(--gold-deep);
+  stroke-width: 1.4;
+  stroke-dasharray: 4 6;
+}
+.jf-proj {
+  stroke: var(--net-2);
+  stroke-width: 1.6;
+  stroke-dasharray: 4 5;
+}
+.jf-q {
+  animation: jf-fade 0.4s var(--ease-out) both;
+}
+.jf-q-handle {
+  outline: none;
+  cursor: grab;
+}
+.jf-q-hit {
+  fill: transparent;
+}
+.jf-q-ring {
+  fill: var(--mask);
+  stroke: var(--gold-deep);
+  stroke-width: 3;
+}
+.jf-q-dot {
+  fill: var(--ink);
+}
+.jf-q-handle:focus-visible .jf-q-ring {
+  stroke: var(--ink);
+  stroke-width: 4;
+}
+@keyframes jf-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.jf-aid-side {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+.jf-aid-lead {
+  font-size: 17px;
+  color: var(--ink-2);
+  line-height: 1.7;
+}
+.jf-sliders,
+.jf-readout {
+  display: grid;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: var(--mask);
+  box-shadow: inset 0 0 0 1px var(--mask-edge);
+}
+.jf-slider {
+  display: grid;
+  gap: 6px;
+}
+.jf-slider-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.jf-slider-sym {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+}
+.jf-slider output {
+  font-size: 14px;
+  color: var(--ink);
+}
+.jf-slider input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 28px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.jf-slider input[type='range']::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--copper);
+}
+.jf-slider input[type='range']::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--copper);
+}
+.jf-slider input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  margin-top: -9px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 2px solid var(--gold-deep);
+}
+.jf-slider input[type='range']::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 2px solid var(--gold-deep);
+}
+.jf-readout {
+  gap: 8px;
+  transition: box-shadow 0.3s var(--ease-out);
+}
+.jf-readout.is-on {
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+.jf-read-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 600;
+}
+.jf-read-row .mono {
+  font-size: 16px;
+}
+.jf-read-fx {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--ink-2);
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Problems ---------- */
+.jf-probs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+.jf-prob {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  padding: 20px 22px;
+  border-radius: 16px;
+  background: var(--mask);
+  box-shadow: inset 0 0 0 1px var(--mask-edge);
+}
+.jf-prob.has-fig {
+  grid-template-columns: 40px minmax(0, 1fr) 210px;
+}
+.jf-prob-pad {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: inset 0 0 0 1.5px var(--gold-deep);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+.jf-prob-text {
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--ink);
+  max-width: 68ch;
+  padding-top: 4px;
+}
+.jf-prob-fig {
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  padding: 10px 10px 8px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px var(--mask-edge);
+  cursor: zoom-in;
+  transition: box-shadow 0.25s var(--ease-out);
+}
+.jf-prob-fig:hover {
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+.jf-prob-fig img {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+}
+.jf-prob-zoom {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+/* ---------- Figure viewer ---------- */
+.jf-lb {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(24, 32, 27, 0.55);
+  animation: jf-fade 0.25s var(--ease-out) both;
+}
+.jf-lb-card {
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 760px);
+  max-height: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--mask);
+  box-shadow: 0 24px 64px rgba(24, 32, 27, 0.28);
+  animation: jf-pop 0.35s var(--ease-out) both;
+}
+.jf-lb-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 14px 12px 20px;
+  border-bottom: 1px solid var(--mask-edge);
+}
+[dir='rtl'].jf-lb-head {
+  padding: 12px 20px 12px 14px;
+}
+.jf-lb-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 17px;
+}
+.jf-lb-img {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #fff;
+}
+.jf-lb-img img {
+  width: auto;
+  height: min(62dvh, 560px);
+  max-width: 100%;
+  object-fit: contain;
+}
+@keyframes jf-pop {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .jf {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .jf-index {
+    padding: 8px 12px;
+    border-inline-end: 0;
+    border-bottom: 1px solid var(--mask-edge);
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+  .jf-index ol {
+    display: flex;
+    gap: 4px;
+  }
+  .jf-index ol::before,
+  .jf-index ol::after,
+  .jf-keys {
+    display: none;
+  }
+  .jf-index-btn,
+  [dir='rtl'] .jf-index-btn {
+    min-height: 40px;
+    padding: 4px 12px 4px 4px;
+    white-space: nowrap;
+    font-size: 14px;
+  }
+  [dir='rtl'] .jf-index-btn {
+    padding: 4px 4px 4px 12px;
+  }
+  .jf-index-btn.is-current {
+    background: var(--mask-2);
+  }
+  .jf-doc {
+    padding: 20px 32px 120px;
+  }
+}
+
+@media (max-width: 900px) {
+  .jf-bias,
+  .jf-aid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .jf-bias-fig {
+    position: static;
+  }
+  .jf-sch {
+    max-height: none;
+  }
+  .jf-now {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 60px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: var(--mask);
+    box-shadow: inset 0 0 0 1.5px var(--ink);
+  }
+  .jf-now .jf-num {
+    background: var(--gold);
+    color: var(--ink);
+    box-shadow: inset 0 0 0 1.5px var(--gold-deep);
+  }
+  .jf-now-fx {
+    font-family: var(--font-display);
+    font-size: 18px;
+    line-height: 1.45;
+  }
+  .jf-now-idle {
+    font-size: 15px;
+    color: var(--ink-3);
+  }
+  .jf-syms {
+    columns: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .jf-doc {
+    padding: 16px 16px 100px;
+  }
+  .jf-sec {
+    padding: 32px 0 36px;
+  }
+  .jf-h {
+    margin-bottom: 14px;
+  }
+  .jf-sec {
+    padding-top: 24px;
+  }
+  .jf-bias-fig {
+    gap: 10px;
+  }
+  .jf-sch {
+    max-height: 46dvh;
+  }
+  .jf-tick {
+    font-size: 20px;
+  }
+  .jf-axlab {
+    font-size: 22px;
+  }
+  .jf-mark {
+    font-size: 21px;
+  }
+  .jf-qlab {
+    font-size: 26px;
+  }
+  .jf-official {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 20px 16px;
+    justify-items: center;
+  }
+  .jf-vet {
+    --s: 0.8;
+    order: -1;
+  }
+  .jf-official-ar {
+    order: 0;
+    font-size: 18px;
+  }
+  .jf-official-en {
+    order: 1;
+    font-size: 15px;
+  }
+  .jf-sym {
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .jf-meter i {
+    width: 8px;
+  }
+  .jf-fx-btn {
+    gap: 12px;
+    padding: 8px 10px;
+    min-height: 50px;
+  }
+  .jf-fx-text {
+    font-size: 18px;
+  }
+  .jf-fx-part + .jf-fx-part {
+    margin-left: 0;
+    display: block;
+  }
+  .jf-link {
+    margin-left: 52px;
+  }
+  .jf-prob,
+  .jf-prob.has-fig {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 14px;
+    padding: 16px;
+  }
+  .jf-prob-pad {
+    width: 36px;
+    height: 36px;
+  }
+  .jf-prob-text {
+    font-size: 17px;
+    padding-top: 2px;
+  }
+  .jf-prob-fig {
+    grid-column: 2;
+    justify-self: start;
+    width: min(100%, 240px);
+  }
+  .jf-lb {
+    padding: 12px;
+  }
+  .jf-lb-img {
+    padding: 14px;
+  }
+  .jf-lb-img img {
+    height: auto;
+    max-height: 60dvh;
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jf-w,
+  .jf-curve {
+    transition: none;
+  }
+  .jf-p.is-hot .jf-halo,
+  .jf-q,
+  .jf-lb,
+  .jf-lb-card {
+    animation: none;
+  }
+}

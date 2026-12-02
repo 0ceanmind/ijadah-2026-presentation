@@ -1,0 +1,165 @@
+@import '@fontsource-variable/alexandria';
+@import '@fontsource-variable/readex-pro';
+@import '@fontsource/martian-mono/400.css';
+@import '@fontsource/martian-mono/600.css';
+
+:root {
+  /* White solder mask board */
+  --mask: #f3f6f1;
+  --mask-2: #e8ede5;
+  --mask-3: #dbe2d6;
+  --mask-edge: #c9d2c3;
+  /* Copper and gold */
+  --copper: #b8743a;
+  --copper-dim: #d7b190;
+  --copper-faint: rgba(184, 116, 58, 0.09);
+  --gold: #d2a646;
+  --gold-deep: #a97f22;
+  --gold-hi: #f1d48a;
+  /* Silkscreen ink */
+  --ink: #18201b;
+  --ink-2: #3a453e;
+  --ink-3: #5d6a61;
+  --ink-4: #8a958d;
+  /* IC package */
+  --package: #1d211f;
+  --package-2: #2b302d;
+  --pin: #c9ccc8;
+  /* Goal nets (college logo colours) */
+  --net-1: #3f8f31;
+  --net-2: #1b7fb5;
+  --net-3: #c41f27;
+  --net-4: #8a6239;
+  --net-1-soft: #e3efdf;
+  --net-2-soft: #dfecf4;
+  --net-3-soft: #f6e1df;
+  --net-4-soft: #efe6dc;
+
+  --font-display: 'Alexandria Variable', 'Readex Pro Variable', system-ui, sans-serif;
+  --font-body: 'Readex Pro Variable', 'Alexandria Variable', system-ui, sans-serif;
+  --font-mono: 'Martian Mono', ui-monospace, monospace;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --stage-w: 1600px;
+  --stage-h: 900px;
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--mask-2);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow: hidden;
+}
+
+::selection {
+  background: var(--gold-hi);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold-deep);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+a {
+  color: var(--copper);
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  margin: 0;
+  text-wrap: balance;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--copper-dim) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--copper-dim);
+  border-radius: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

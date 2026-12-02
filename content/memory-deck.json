@@ -1,0 +1,1224 @@
+{
+  "title": "Computer Memory",
+  "date": "12/2/2026",
+  "slides": [
+    {
+      "n": 1,
+      "heading": "Computer Memory",
+      "bullets": [],
+      "subitems": {},
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image1.png",
+          "depicts": "Flat green RAM module icon with three chips",
+          "reuse": true
+        },
+        {
+          "file": "image4.png",
+          "depicts": "Optical disc drive icon with tray ejecting a gold CD",
+          "reuse": true
+        },
+        {
+          "file": "image5.png",
+          "depicts": "Flat SSD drive icon with red SSD label",
+          "reuse": true
+        },
+        {
+          "file": "image2.png",
+          "depicts": "Grid of 16 grey storage device glyph icons (floppy, SD, USB, HDD, cloud, laptop, phone)",
+          "reuse": true
+        },
+        {
+          "file": "image6.png",
+          "depicts": "Flat blue hard disk drive icon showing platter and arm",
+          "reuse": true
+        },
+        {
+          "file": "image3.png",
+          "depicts": "Flat blue integrated circuit chip icon",
+          "reuse": true
+        }
+      ],
+      "images": [
+        {
+          "file": "image1.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 15,
+            "y": 97,
+            "w": 142,
+            "h": 115
+          }
+        },
+        {
+          "file": "image2.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 377,
+            "y": 303,
+            "w": 169,
+            "h": 169
+          }
+        },
+        {
+          "file": "image3.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 802,
+            "y": 93,
+            "w": 136,
+            "h": 123
+          }
+        },
+        {
+          "file": "image4.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 204,
+            "y": 104,
+            "w": 98,
+            "h": 98
+          }
+        },
+        {
+          "file": "image5.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 392,
+            "y": 89,
+            "w": 113,
+            "h": 113
+          }
+        },
+        {
+          "file": "image6.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 609,
+            "y": 86,
+            "w": 110,
+            "h": 110
+          }
+        }
+      ],
+      "notes": "Title slide. Title and date are native text (not images). Six icons arranged around the title: image1 left, image4/5/6 across the top, image3 right, image2 centered below."
+    },
+    {
+      "n": 2,
+      "heading": "What is Computer Memory?",
+      "bullets": [
+        "Computer memory refers to the electronic components that store data and instructions for immediate access and use by the computer's central processing unit (CPU).",
+        "A computer system is made up of a combination of types of computer memory.",
+        "It can store both input and output data.",
+        "Computer memory is the collection of storage units that store binary information in bits.",
+        "The memory block is split into smaller components called cells."
+      ],
+      "subitems": {},
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image8.png",
+          "depicts": "Isometric set of storage media: HDDs, CDs, floppies, USB sticks, RAM, SD cards",
+          "reuse": true
+        }
+      ],
+      "images": [
+        {
+          "file": "image7.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 9,
+            "y": 8,
+            "w": 752,
+            "h": 305
+          }
+        },
+        {
+          "file": "image8.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 249,
+            "y": 330,
+            "w": 390,
+            "h": 181
+          }
+        }
+      ],
+      "notes": "Text panel image7 holds heading and bullets."
+    },
+    {
+      "n": 3,
+      "heading": "Importance of Computer Memory",
+      "bullets": [
+        "In a computer system, memory stores different types of data such as audio, video, documents and images etc.",
+        "This data can be retrieved as and when required. The CPU selects memory cells for reading and writing data based on the task that the user wants the computer to accomplish."
+      ],
+      "subitems": {},
+      "diagram": {
+        "kind": "flow",
+        "data": {
+          "source": "image10.png",
+          "nodes": [
+            {
+              "id": "cpu",
+              "label": "CPU"
+            },
+            {
+              "id": "memory",
+              "label": "Memory"
+            }
+          ],
+          "edges": [
+            {
+              "from": "cpu",
+              "to": "memory",
+              "direction": "bidirectional",
+              "label_lines": [
+                "0010",
+                "0100",
+                "0110"
+              ]
+            }
+          ]
+        }
+      },
+      "illustrations": [],
+      "images": [
+        {
+          "file": "image9.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 9,
+            "y": 1,
+            "w": 687,
+            "h": 269
+          }
+        },
+        {
+          "file": "image10.png",
+          "class": "diagram",
+          "pos_pt": {
+            "x": 331,
+            "y": 295,
+            "w": 221,
+            "h": 183
+          }
+        }
+      ],
+      "notes": "Text panel image9. image10 is a simple diagram: CPU chip and Memory module joined by a two-way arrow carrying binary values 0010, 0100, 0110."
+    },
+    {
+      "n": 4,
+      "heading": "Working Flow of Memory System In Computer",
+      "bullets": [],
+      "subitems": {},
+      "diagram": {
+        "kind": "flow",
+        "data": {
+          "source": "image11.png",
+          "direction": "left_to_right",
+          "nodes": [
+            {
+              "id": "cpu",
+              "label": "CPU"
+            },
+            {
+              "id": "cache",
+              "label": "Cache Memory"
+            },
+            {
+              "id": "main",
+              "label": "Main Memory"
+            },
+            {
+              "id": "secondary",
+              "label": "Secondary Storage (Disk)",
+              "shape": "cylinder"
+            }
+          ],
+          "edges": [
+            {
+              "from": "cpu",
+              "to": "cache",
+              "direction": "bidirectional",
+              "transfer": "Word Transfer",
+              "speed": "Fast"
+            },
+            {
+              "from": "cache",
+              "to": "main",
+              "direction": "bidirectional",
+              "transfer": "Block Transfer",
+              "speed": "Slow"
+            },
+            {
+              "from": "main",
+              "to": "secondary",
+              "direction": "bidirectional",
+              "transfer": "Page Transfer",
+              "speed": "Slower"
+            }
+          ]
+        }
+      },
+      "illustrations": [],
+      "images": [
+        {
+          "file": "image11.png",
+          "class": "diagram",
+          "pos_pt": {
+            "x": 126,
+            "y": 137,
+            "w": 649,
+            "h": 220
+          }
+        }
+      ],
+      "notes": "Heading is native slide text. Speed labels (Fast/Slow/Slower) are in red under each arrow. Main Memory box is drawn taller than the others; the CPU box shows a small stacked-register graphic."
+    },
+    {
+      "n": 5,
+      "heading": "Characteristics of Memory in Computer",
+      "bullets": [
+        "The storage capacity of external devices is measured in words, while internal memory is measured in bytes.",
+        "Unit of transfer measures the transfer rate of bits that can be either read or written in and out of memory devices.",
+        "The internal memory in a computer is inbuilt within it, whereas external memory is present as a separate storage device such as USB or disk.",
+        "There are 4 methods to access memory, including DMA, Associate Access Method, Sequential Access Method and Random Access Method."
+      ],
+      "subitems": {},
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [],
+      "images": [
+        {
+          "file": "image12.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 23,
+            "y": 17,
+            "w": 805,
+            "h": 411
+          }
+        }
+      ],
+      "notes": "Single text panel image12. 'Associate Access Method' is as written (likely meant Associative)."
+    },
+    {
+      "n": 6,
+      "heading": "Functions of Computer Memory",
+      "bullets": [
+        "Its primary function is to store and retrieve data that the computer's processor can quickly access.",
+        "Memory provides the CPU with quick access to data and instructions needed for processing.",
+        "Faster memory access speeds up the overall performance of the computer by reducing the time the CPU spends waiting for data."
+      ],
+      "subitems": {},
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image14.png",
+          "depicts": "RAM stick labelled Temporary Storage, purple USB drive labelled Permanent Storage",
+          "reuse": false
+        }
+      ],
+      "images": [
+        {
+          "file": "image13.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 81,
+            "y": 20,
+            "w": 799,
+            "h": 259
+          }
+        },
+        {
+          "file": "image14.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 346,
+            "y": 315,
+            "w": 220,
+            "h": 143
+          }
+        }
+      ],
+      "notes": "Text panel image13. image14 has baked-in labels 'Temporary Storage' (RAM stick) and 'Permanent Storage' (USB flash drive); low resolution with a cropped lavender card edge, so reuse false. Recreate the two labelled items natively."
+    },
+    {
+      "n": 7,
+      "heading": "Types of Computer Memory",
+      "bullets": [
+        "There are 3 types of computer memory:"
+      ],
+      "subitems": {
+        "0": [
+          "1. Primary Memory",
+          "2. Secondary Memory",
+          "3. Cache Memory"
+        ]
+      },
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image16.png",
+          "depicts": "Six labelled devices: RAM stick, RAM chip, SSD, USB flash drive, SD card, CD-ROM",
+          "reuse": false
+        }
+      ],
+      "images": [
+        {
+          "file": "image15.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 16,
+            "y": 7,
+            "w": 751,
+            "h": 227
+          }
+        },
+        {
+          "file": "image16.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 253,
+            "y": 262,
+            "w": 400,
+            "h": 203
+          }
+        }
+      ],
+      "notes": "Text panel image15. image16 captions (baked in): 'RAM', (RAM chip icon), (SSD icon), 'USB flash Drive', 'SD Card', 'CD ROM disc'. Low-res collage, reuse false."
+    },
+    {
+      "n": 8,
+      "heading": "1. Primary Memory",
+      "bullets": [
+        "It is also known as main memory of computer system.",
+        "It uses semiconductor technology and hence is commonly called semiconductor memory.",
+        "Primary memory is of two types,"
+      ],
+      "subitems": {
+        "2": [
+          "a. RAM",
+          "b. ROM"
+        ]
+      },
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [],
+      "images": [
+        {
+          "file": "image17.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 24,
+            "y": 19,
+            "w": 812,
+            "h": 319
+          }
+        }
+      ],
+      "notes": "Single text panel image17."
+    },
+    {
+      "n": 9,
+      "heading": "a. RAM",
+      "bullets": [
+        "RAM (Random Access Memory) is a volatile memory.",
+        "It is the computer’s temporary storage that the CPU actively uses to store and retrieve data that is currently being processed.",
+        "It loses its contents when the power is turned off. This is in contrast to non-volatile secondary storage devices like hard drives or SSDs.",
+        "RAM is of 2 types:"
+      ],
+      "subitems": {
+        "3": [
+          "a. SRAM (Static RAM) - SRAM is less dense and expensive than DRAM but is speedier and more energy-efficient. SRAM uses flip-flops to store data. It doesn't require constant refreshing & often used in cache memory.",
+          "b. DRAM (Dynamic RAM) - DRAM uses capacitors as its data storage medium. Requires constant refreshing to r[unreadable]"
+        ]
+      },
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image19.png",
+          "depicts": "Vertical green RAM module icon",
+          "reuse": true
+        }
+      ],
+      "images": [
+        {
+          "file": "image18.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 17,
+            "y": 7,
+            "w": 925,
+            "h": 496
+          }
+        },
+        {
+          "file": "image19.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 774,
+            "y": -13,
+            "w": 115,
+            "h": 142
+          }
+        }
+      ],
+      "notes": "Text panel image18. The DRAM sentence is cut off at the bottom edge of the source image: it ends 'Requires constant refreshing to r' and the rest is missing from the deck (not recoverable). image19 sits at the top-right corner, partly off-slide (negative y offset)."
+    },
+    {
+      "n": 10,
+      "heading": "b. ROM",
+      "bullets": [
+        "ROM (Read Only Memory) is a non-volatile memory.",
+        "It stores information even when there is a power supply failed/ interrupted/stopped.",
+        "As its name refers to read-only memory, we can only read the programs and data that is stored on it.",
+        "It contains some electronic fuses that can be programmed for a piece of specific information.",
+        "It is also known as permanent memory."
+      ],
+      "subitems": {},
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image21.png",
+          "depicts": "Flat blue vertical IC chip icon",
+          "reuse": true
+        }
+      ],
+      "images": [
+        {
+          "file": "image20.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 15,
+            "y": 9,
+            "w": 869,
+            "h": 385
+          }
+        },
+        {
+          "file": "image21.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 796,
+            "y": 39,
+            "w": 97,
+            "h": 107
+          }
+        }
+      ],
+      "notes": "Text panel image20. image21 placed top-right."
+    },
+    {
+      "n": 11,
+      "heading": null,
+      "bullets": [
+        "ROM is of 3 types:"
+      ],
+      "subitems": {
+        "0": [
+          "a. PROM (Programmable Read Only Memory) -  This read-only memory is modifiable once by the user. The user purchases a blank PROM and uses a PROM program to put the required contents into the PROM. Its content can’t be erased once written.",
+          "b. EPROM (Erasable Programmable Read Only Memory): EPROM is an extension to PROM where you can erase the content of ROM by exposing it to Ultraviolet rays for nearly 40 minutes.",
+          "c. EEPROM (Electrically Erasable Programmable Read Only Memory): Here the written contents can be erased electrically. You can delete and reprogramme EEPROM up to 10,000 times."
+        ]
+      },
+      "diagram": {
+        "kind": "tree",
+        "data": {
+          "source": "image23.png",
+          "caption": "Classification of computer memory",
+          "root": {
+            "label": "Types of memory",
+            "children": [
+              {
+                "label": "RAM",
+                "children": [
+                  {
+                    "label": "SRAM"
+                  },
+                  {
+                    "label": "DRAM"
+                  }
+                ]
+              },
+              {
+                "label": "ROM",
+                "children": [
+                  {
+                    "label": "PROM"
+                  },
+                  {
+                    "label": "EPROM"
+                  },
+                  {
+                    "label": "EEPROM"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "illustrations": [],
+      "images": [
+        {
+          "file": "image22.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 46,
+            "y": 23,
+            "w": 803,
+            "h": 299
+          }
+        },
+        {
+          "file": "image23.png",
+          "class": "diagram",
+          "pos_pt": {
+            "x": 290,
+            "y": 331,
+            "w": 316,
+            "h": 129
+          }
+        }
+      ],
+      "notes": "No heading on this slide; it continues slide 10 (ROM). Text panel image22. image23 is a small green-outlined tree diagram with caption 'Classification of computer memory'."
+    },
+    {
+      "n": 12,
+      "heading": "2. Secondary Memory",
+      "bullets": [
+        "It is also known as auxiliary memory / backup memory.",
+        "It is non-volatile memory.",
+        "The data or information stored in secondary memory is permanent, and it is slower than primary memory.",
+        "CPU doesn’t need to access or process immediately.",
+        "Secondary memory is of 3 types:"
+      ],
+      "subitems": {
+        "4": [
+          "a. Magnetic Storage",
+          "b. Optical Storage",
+          "c. Flash Storage"
+        ]
+      },
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image25.png",
+          "depicts": "Collage of secondary storage: SD card, floppies, cassette, external HDD, HDD, USB, CDs",
+          "reuse": false
+        }
+      ],
+      "images": [
+        {
+          "file": "image24.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 32,
+            "y": 22,
+            "w": 690,
+            "h": 323
+          }
+        },
+        {
+          "file": "image25.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 480,
+            "y": 258,
+            "w": 320,
+            "h": 146
+          }
+        }
+      ],
+      "notes": "Text panel image24. image25 has a baked-in red caption reading 'Types OF Computer Secondry Storage Device' (typos in original). Low-res stock collage, reuse false."
+    },
+    {
+      "n": 13,
+      "heading": "a. Magnetic Storage",
+      "bullets": [
+        "Magnetic Storage is also known as magnetic memory / magnetic media.",
+        "In the Magnetic storage devices, all data are stored with using magnetized medium, and those types of data saved in that medium in the binary form like as 0 and 1.",
+        "Magnetic storage devices are non-volatile in nature.",
+        "On the magnetic storage devices can be performed read/write activities very easily.",
+        "Some examples of magnetic storage devices are: Magnetic Tape, Floppy disks, HDD etc."
+      ],
+      "subitems": {},
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image27.png",
+          "depicts": "Labelled grid of six storage devices from CD-ROM drive to cassette",
+          "reuse": false
+        }
+      ],
+      "images": [
+        {
+          "file": "image26.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 43,
+            "y": 23,
+            "w": 587,
+            "h": 262
+          }
+        },
+        {
+          "file": "image27.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 251,
+            "y": 298,
+            "w": 305,
+            "h": 170
+          }
+        }
+      ],
+      "notes": "Text panel image26. image27 is a 3x2 photo grid with baked-in labels: CD ROM, FLASH DRIVE, FLOPPY  DISK (row 1); HARD DISK, ZIP DRIVE, MAGNETIC TAPE (row 2). Low-res, reuse false."
+    },
+    {
+      "n": 14,
+      "heading": "b. Optical Storage",
+      "bullets": [
+        "As compared to magnetic memory, optical memory is a relatively new secondary storage medium.",
+        "it can store large amounts of text of data in limited space.",
+        "An optical-disk storage system consists of a rotating disk, which is coated with a thin metal or any other material that is highly reflective.",
+        "laser beam technology is used for recording/reading data on a disk. Due to this, optical disks are also known as laser disks or optical laser disks.",
+        "Examples of optical storage devices are: CD, DVD."
+      ],
+      "subitems": {},
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image29.png",
+          "depicts": "Three optical discs: CD, DVD and Blu-ray",
+          "reuse": true
+        }
+      ],
+      "images": [
+        {
+          "file": "image28.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 11,
+            "y": 12,
+            "w": 649,
+            "h": 258
+          }
+        },
+        {
+          "file": "image29.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 328,
+            "y": 316,
+            "w": 213,
+            "h": 137
+          }
+        }
+      ],
+      "notes": "Text panel image28. Lowercase starts of bullets 2 and 4 are as in the original."
+    },
+    {
+      "n": 15,
+      "heading": "c. Flash Storage",
+      "bullets": [
+        "Flash memory is secondary memory and so it is not volatile.",
+        "This flash memory works on the principle of EEPROM.",
+        "ROM operation can only one time write and many times read and we can’t erase it. But Flash Memory can be erased multiple times and update the data or program integrated into it.",
+        "So it gives flexibility to the updation of the program.",
+        "Some examples are: Pen Drive, Memory card."
+      ],
+      "subitems": {},
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image31.png",
+          "depicts": "USB pen drives with several SD and microSD memory cards",
+          "reuse": true
+        }
+      ],
+      "images": [
+        {
+          "file": "image30.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 34,
+            "y": 22,
+            "w": 598,
+            "h": 269
+          }
+        },
+        {
+          "file": "image31.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 519,
+            "y": 230,
+            "w": 322,
+            "h": 173
+          }
+        }
+      ],
+      "notes": "Text panel image30."
+    },
+    {
+      "n": 16,
+      "heading": "3. Cache Memory",
+      "bullets": [
+        "It is a type of high-speed semiconductor memory that can help the CPU run faster.",
+        "Between the CPU and the main memory, it serves as a buffer.",
+        "It is used to store the data and programs that the CPU uses the most frequently."
+      ],
+      "subitems": {},
+      "diagram": {
+        "kind": "pyramid",
+        "data": {
+          "source": "image33.png",
+          "axes": {
+            "left": {
+              "label": "Bigger",
+              "arrow": "down"
+            },
+            "right": {
+              "label": "Faster",
+              "arrow": "up"
+            }
+          },
+          "levels_top_to_bottom": [
+            {
+              "level": "Registers",
+              "size": "~1 KB (~100 b/core)",
+              "latency": ".3 ns",
+              "cost": null
+            },
+            {
+              "level": "L1 Cache",
+              "size": "256 KB (64 KB/core)",
+              "latency": "1.1 ns",
+              "cost": null
+            },
+            {
+              "level": "L2 Cache",
+              "size": "1 MB (256KB/core)",
+              "latency": "3.3 ns",
+              "cost": null
+            },
+            {
+              "level": "L3Cache",
+              "size": "8 MB",
+              "latency": "12.8 ns",
+              "cost": null
+            },
+            {
+              "level": "L4 Cache",
+              "size": "128 MB",
+              "latency": "42.4 ns",
+              "cost": null
+            },
+            {
+              "level": "Main Memory",
+              "size": "32 GB *",
+              "latency": "62.9 ns",
+              "cost": "$5-10/GB"
+            },
+            {
+              "level": "Solid State (flash) Drive",
+              "size": "~200 GB – 1 TB",
+              "latency": "~.1 ms",
+              "cost": "$0.67/GB"
+            },
+            {
+              "level": "Disk Drive",
+              "size": "2-5 TB",
+              "latency": "~3 ms",
+              "cost": "$50/TB"
+            }
+          ]
+        }
+      },
+      "illustrations": [],
+      "images": [
+        {
+          "file": "image32.png",
+          "class": "text",
+          "pos_pt": {
+            "x": 30,
+            "y": 22,
+            "w": 739,
+            "h": 206
+          }
+        },
+        {
+          "file": "image33.png",
+          "class": "diagram",
+          "pos_pt": {
+            "x": 283,
+            "y": 209,
+            "w": 394,
+            "h": 272
+          }
+        }
+      ],
+      "notes": "Text panel image32. Pyramid image33 is low-res (299x169) but every label was legible when zoomed. 'Registers' labels the apex via a pointer arrow. 'L3Cache' has no space in the original. Main Memory size carries an asterisk with no footnote shown. Cost labels are in green inside the bottom three bands. SSD size uses an en dash in the original."
+    },
+    {
+      "n": 17,
+      "heading": "Types of Computer Memory",
+      "bullets": [],
+      "subitems": {},
+      "diagram": {
+        "kind": "tree",
+        "data": {
+          "source": "image34.png",
+          "root": {
+            "label": "Types of Computer Memory",
+            "children": [
+              {
+                "label": "Primary Memory / Internal Memory",
+                "children": [
+                  {
+                    "label": "RAM",
+                    "children": [
+                      {
+                        "label": "SRAM"
+                      },
+                      {
+                        "label": "DRAM"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "ROM",
+                    "children": [
+                      {
+                        "label": "PROM"
+                      },
+                      {
+                        "label": "EPROM"
+                      },
+                      {
+                        "label": "EEPROM"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "Secondary Memory / External Memory",
+                "children": [
+                  {
+                    "label": "Magnetic Storage",
+                    "children": [
+                      {
+                        "label": "Magnetic Tape"
+                      },
+                      {
+                        "label": "Floppy Disk"
+                      },
+                      {
+                        "label": "HDD"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Optical Storage",
+                    "children": [
+                      {
+                        "label": "CD"
+                      },
+                      {
+                        "label": "DVD"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Flash Storage",
+                    "children": [
+                      {
+                        "label": "Pen Drive"
+                      },
+                      {
+                        "label": "Memory Card"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "Cache Memory",
+                "children": []
+              }
+            ]
+          }
+        }
+      },
+      "illustrations": [],
+      "images": [
+        {
+          "file": "image34.png",
+          "class": "diagram",
+          "pos_pt": {
+            "x": 22,
+            "y": 35,
+            "w": 915,
+            "h": 471
+          }
+        }
+      ],
+      "notes": "Whole slide is the tree image34 (blue boxes, red connectors, red root box). Heading here is the root box text, not a separate slide title. Cache Memory has no children."
+    },
+    {
+      "n": 18,
+      "heading": "Comparison ( RAM vs ROM)",
+      "bullets": [],
+      "subitems": {},
+      "diagram": {
+        "kind": "table",
+        "data": {
+          "source": "image35.png",
+          "columns": [
+            "TERMS",
+            "RAM",
+            "ROM"
+          ],
+          "rows": [
+            [
+              "Definition",
+              "RAM can be defined as a temporary memory that can hold the data and instructions if there is adequate power supply.",
+              "ROM can be defined as a permanent memory holding the data even the power is switched off."
+            ],
+            [
+              "Type",
+              "The content in RAM (Random Access Memory) can be accessed and processed.",
+              "The content in ROM (Read Only Memory) can not be processed. It can only be read."
+            ],
+            [
+              "Utility",
+              "It stores immediate instructions required by the processor.",
+              "It keeps the booting instructions of a computer."
+            ],
+            [
+              "Speed & Cost",
+              "High-speed at a higher cost than ROM",
+              "Low-speed at a lesser cost than RAM"
+            ]
+          ]
+        }
+      },
+      "illustrations": [],
+      "images": [
+        {
+          "file": "image35.png",
+          "class": "diagram",
+          "pos_pt": {
+            "x": 175,
+            "y": 97,
+            "w": 543,
+            "h": 347
+          }
+        }
+      ],
+      "notes": "Heading is native slide text (spacing as in original). Table image35: row labels in orange, cell text in blue."
+    },
+    {
+      "n": 19,
+      "heading": "Comparison ( HDD vs SSD)",
+      "bullets": [],
+      "subitems": {},
+      "diagram": {
+        "kind": "table",
+        "data": {
+          "source": "image36.png",
+          "columns": [
+            "Topic",
+            "SSD",
+            "HDD"
+          ],
+          "rows": [
+            [
+              "Speed",
+              "35 to 100 microsecond access speed, nearly 100 times faster than HDD.",
+              "Takes about 5000 to 10, 000 microseconds to access data."
+            ],
+            [
+              "Reliability",
+              "SSD has no moving parts,  so it can keep your data safe when your laptop bag drops or your system gets shaken while it's operating.",
+              "The HDD has moving parts and magnetic platters, so they are prone to get wear and tear with more usage."
+            ],
+            [
+              "Noise",
+              "Since SSD comes with no moving parts, it won't make much noise when working.",
+              "With spinning platters and moving heads,  the HDD will produce noises when functioning."
+            ],
+            [
+              "Heat",
+              "No moving parts and using the flash memory,  the SSD generates less heat, helping increase the lifespan and durability.",
+              "With inside moving parts, more heat will be added and damage the electronics gradually. Higher heat will cause more potential damage."
+            ],
+            [
+              "Power",
+              "SSD uses less power,  so you can enjoy lower engery bill over time and an increased battery life of an laptop.",
+              "HDD costs more power than an SSD, because all the HDD parts are required to spin the platters."
+            ],
+            [
+              "Size",
+              "Available in 2.5\",  1.8\",  and 1.0\", helping save lots of precious space in computers,  especially desktops.",
+              "Usually, HDD has only 3.5\"and 2.5\" size for desktops and laptops respectively, no smaller ones."
+            ]
+          ]
+        }
+      },
+      "illustrations": [],
+      "images": [
+        {
+          "file": "image36.png",
+          "class": "diagram",
+          "pos_pt": {
+            "x": 165,
+            "y": 90,
+            "w": 592,
+            "h": 389
+          }
+        }
+      ],
+      "notes": "Heading is native slide text. Original typos kept: 'engery', 'an laptop', '10, 000', '3.5\"and'. Double spaces after some commas are in the original. Header row is blue, Topic column light green."
+    },
+    {
+      "n": 20,
+      "heading": "Comparison ( DDR1 , DDR2 , DDR3 , DDR4)",
+      "bullets": [],
+      "subitems": {},
+      "diagram": {
+        "kind": "table",
+        "data": {
+          "source": "image37.png",
+          "caption": "RAM   DIFFERENCE",
+          "columns": [
+            "DDR STANDARD",
+            "CLOCK SPEED",
+            "DATA TRANSFER SPEED",
+            "VOLTAGE"
+          ],
+          "rows": [
+            [
+              "SD",
+              "120MHz",
+              "1 GB/S",
+              "3.3V"
+            ],
+            [
+              "DDR",
+              "160MHz",
+              "2.5GB/S",
+              "2.5V"
+            ],
+            [
+              "DDR2",
+              "320MHz",
+              "5.3GB/S",
+              "1.8V"
+            ],
+            [
+              "DDR3",
+              "670MHz",
+              "11.5GB/S",
+              "1.3V"
+            ],
+            [
+              "DDR4",
+              "1320MHz",
+              "22 GB/S",
+              "1.2V"
+            ]
+          ]
+        }
+      },
+      "illustrations": [],
+      "images": [
+        {
+          "file": "image37.png",
+          "class": "diagram",
+          "pos_pt": {
+            "x": 154,
+            "y": 116,
+            "w": 627,
+            "h": 319
+          }
+        }
+      ],
+      "notes": "Heading is native slide text (says DDR1 but the table row is labelled 'DDR'; table also includes an 'SD' row). Table image37 is low-res (345x146) but all cells legible when zoomed; title row reads 'RAM   DIFFERENCE'."
+    },
+    {
+      "n": 21,
+      "heading": null,
+      "bullets": [],
+      "subitems": {},
+      "diagram": {
+        "kind": "none",
+        "data": null
+      },
+      "illustrations": [
+        {
+          "file": "image38.png",
+          "depicts": "3D white robot reclining against red THANKS letters",
+          "reuse": true
+        }
+      ],
+      "images": [
+        {
+          "file": "image38.png",
+          "class": "illustration",
+          "pos_pt": {
+            "x": 295,
+            "y": 168,
+            "w": 316,
+            "h": 204
+          }
+        }
+      ],
+      "notes": "Closing slide; only content is image38 with the word 'THANKS' baked into the picture."
+    }
+  ],
+  "slide_size_pt": {
+    "w": 960,
+    "h": 540,
+    "note": "inferred (16:9); presentation.xml not in source folder"
+  }
+}
